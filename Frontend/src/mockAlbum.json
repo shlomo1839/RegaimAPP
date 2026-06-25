@@ -1,0 +1,33 @@
+{
+  "albumId": "album-123",
+  "title": "האלבום הדיגיטלי הראשון שלי",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "layoutType": "single-image",
+      "images": [
+        {
+          "id": "img-1",
+          "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+          "crop": { "x": 50, "y": 50 }
+        }
+      ]
+    },
+    {
+      "pageNumber": 2,
+      "layoutType": "collage-2",
+      "images": [
+        {
+          "id": "img-2",
+          "url": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8",
+          "crop": { "x": 50, "y": 50 }
+        },
+        {
+          "id": "img-3",
+          "url": "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07",
+          "crop": { "x": 50, "y": 50 }
+        }
+      ]
+    }
+  ]
+}
